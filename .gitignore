@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - Sniffer
+packets.csv
+*.log
+.scapy_cache*
+
+# Project specific - Phishing
+*.pptx
+*.pdf
+
+# Project specific - Secure Coding
+*.db
+uploads/
+bandit*.txt
+bandit*.json
+
+# Keep .env.example but ignore actual .env
+.env

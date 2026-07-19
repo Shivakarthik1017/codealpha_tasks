@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha - Phishing Awareness Training</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-halved"></i>
+                <span>PhishAware</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#introduction" class="nav-link">Home</a></li>
+                <li><a href="#what-is-phishing" class="nav-link">Phishing</a></li>
+                <li><a href="#types" class="nav-link">Types</a></li>
+                <li><a href="#examples" class="nav-link">Examples</a></li>
+                <li><a href="#protection" class="nav-link">Protection</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                <li><a href="#checklist" class="nav-link">Checklist</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="introduction">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-graduation-cap"></i>
+                Cybersecurity Awareness Training
+            </div>
+            <h1 class="hero-title">Don't Take the Bait</h1>
+            <p class="hero-subtitle">Master the art of identifying and preventing phishing attacks. Protect yourself and your organization from cyber threats.</p>
+            <div class="hero-actions">
+                <a href="#what-is-phishing" class="btn btn-primary">
+                    <i class="fas fa-book-open"></i> Start Learning
+                </a>
+                <a href="#quiz" class="btn btn-secondary">
+                    <i class="fas fa-question-circle"></i> Take Quiz
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="90">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">of breaches start with phishing</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3.4">0</span><span class="stat-suffix">B+</span>
+                    <span class="stat-label">phishing emails sent daily</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4.91">0</span><span class="stat-suffix">M</span>
+                    <span class="stat-label">dollars lost per attack</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- What is Phishing -->
+    <section class="section" id="what-is-phishing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>What is Phishing?</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="content-grid">
+                <div class="content-text">
+                    <p class="lead">Phishing is a type of cyber attack where criminals impersonate legitimate organizations or individuals to trick victims into revealing sensitive information.</p>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Deceptive Emails</h4>
+                            <p>Attackers send emails that appear to be from trusted sources like banks, government agencies, or colleagues.</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-link"></i>
+                            <h4>Malicious Links</h4>
+                            <p>Emails contain links to fake websites designed to steal login credentials, credit card numbers, or personal data.</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-file"></i>
+                            <h4>Dangerous Attachments</h4>
+                            <p>Attachments may contain malware that infects your device and compromises your data security.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-visual">
+                    <div class="phishing-diagram">
+                        <div class="diagram-step">
+                            <div class="step-icon"><i class="fas fa-user"></i></div>
+                            <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+                            <div class="step-label">Attacker</div>
+                        </div>
+                        <div class="diagram-step">
+                            <div class="step-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+                            <div class="step-label">Phishing Email</div>
+                        </div>
+                        <div class="diagram-step">
+                            <div class="step-icon"><i class="fas fa-user-shield"></i></div>
+                            <div class="step-label">Victim</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of Phishing -->
+    <section class="section section-dark" id="types">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Types of Phishing Attacks</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="types-grid">
+                <div class="type-card" data-type="email">
+                    <div class="type-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Email Phishing</h3>
+                    <p>Mass emails sent to many targets, impersonating legitimate companies. Often contains urgent calls to action like "Verify your account" or "Payment required."</p>
+                    <div class="type-tags">
+                        <span>Mass-targeted</span>
+                        <span>Urgency-based</span>
+                    </div>
+                </div>
+                <div class="type-card" data-type="sms">
+                    <div class="type-icon"><i class="fas fa-message"></i></div>
+                    <h3>SMS Phishing (Smishing)</h3>
+                    <p>Phishing via text messages. Attackers send SMS with malicious links claiming to be from banks, delivery services, or government agencies.</p>
+                    <div class="type-tags">
+                        <span>Text-based</span>
+                        <span>Mobile-targeted</span>
+                    </div>
+                </div>
+                <div class="type-card" data-type="voice">
+                    <div class="type-icon"><i class="fas fa-phone"></i></div>
+                    <h3>Voice Phishing (Vishing)</h3>
+                    <p>Phone call phishing where attackers pose as tech support, bank representatives, or government officials to extract sensitive information.</p>
+                    <div class="type-tags">
+                        <span>Phone-based</span>
+                        <span>Social engineering</span>
+                    </div>
+                </div>
+                <div class="type-card" data-type="website">
+                    <div class="type-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Fake Websites</h3>
+                    <p>Fraudulent websites that mimic legitimate ones. Often uses similar domain names (e.g., go0gle.com instead of google.com) to trick users.</p>
+                    <div class="type-tags">
+                        <span>Domain spoofing</span>
+                        <span>Credential theft</span>
+                    </div>
+                </div>
+                <div class="type-card" data-type="social">
+                    <div class="type-icon"><i class="fas fa-users"></i></div>
+                    <h3>Social Engineering</h3>
+                    <p>Psychological manipulation to trick people into revealing information. Includes pretexting, baiting, and tailgating techniques.</p>
+                    <div class="type-tags">
+                        <span>Psychological</span>
+                        <span>Manipulation</span>
+                    </div>
+                </div>
+                <div class="type-card" data-type="spear">
+                    <div class="type-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Spear Phishing</h3>
+                    <p>Targeted attacks on specific individuals or organizations. Attackers research their targets to create highly convincing, personalized messages.</p>
+                    <div class="type-tags">
+                        <span>Targeted</span>
+                        <span>Personalized</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real World Examples -->
+    <section class="section" id="examples">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Real-World Phishing Examples</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="examples-timeline">
+                <div class="example-card">
+                    <div class="example-year">2016</div>
+                    <div class="example-content">
+                        <h3>Democratic National Committee (DNC) Hack</h3>
+                        <p>Spear-phishing emails sent to DNC staffers led to one of the most significant political data breaches in US history. The attack compromised thousands of emails and documents.</p>
+                        <div class="example-impact">
+                            <span><i class="fas fa-exclamation-triangle"></i> Impact: Political data breach</span>
+                            <span><i class="fas fa-users"></i> Targets: 100+ staffers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="example-card">
+                    <div class="example-year">2017</div>
+                    <div class="example-content">
+                        <h3>Google Docs Phishing Attack</h3>
+                        <p>A sophisticated phishing attack tricked users into granting access to a fake Google Docs app. The attack spread rapidly through contacts, affecting over 1 million users in hours.</p>
+                        <div class="example-impact">
+                            <span><i class="fas fa-exclamation-triangle"></i> Impact: Account takeover</span>
+                            <span><i class="fas fa-users"></i> Targets: 1M+ users</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="example-card">
+                    <div class="example-year">2020</div>
+                    <div class="example-content">
+                        <h3>Twitter Bitcoin Scam</h3>
+                        <p>Attackers used social engineering to access Twitter's internal tools, posting fraudulent tweets from verified accounts (including Elon Musk, Bill Gates) promising to double Bitcoin payments.</p>
+                        <div class="example-impact">
+                            <span><i class="fas fa-exclamation-triangle"></i> Impact: $120K+ stolen</span>
+                            <span><i class="fas fa-users"></i> Targets: 130+ accounts</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="example-card">
+                    <div class="example-year">2023</div>
+                    <div class="example-content">
+                        <h3>MGM Resorts Ransomware</h3>
+                        <p>A vishing attack tricked IT help desk into resetting credentials, leading to a ransomware attack that cost MGM over $100 million in losses and disrupted operations for days.</p>
+                        <div class="example-impact">
+                            <span><i class="fas fa-exclamation-triangle"></i> Impact: $100M+ losses</span>
+                            <span><i class="fas fa-users"></i> Targets: Corporate systems</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Identify Phishing -->
+    <section class="section section-dark" id="identify">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>How to Identify Phishing</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="identify-grid">
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <h3>Urgency or Threats</h3>
+                    <p>"Your account will be closed!" or "Immediate action required!" - Legitimate organizations don't create false urgency.</p>
+                </div>
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-at"></i></div>
+                    <h3>Suspicious Sender</h3>
+                    <p>Check the email address carefully. Look for misspellings (amaz0n.com, paypa1.com) or unusual domains (gmail.com instead of company.com).</p>
+                </div>
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-spell-check"></i></div>
+                    <h3>Poor Grammar</h3>
+                    <p>Phishing emails often contain spelling errors, awkward phrasing, and grammatical mistakes that legitimate companies would catch.</p>
+                </div>
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-link"></i></div>
+                    <h3>Suspicious Links</h3>
+                    <p>Hover over links before clicking. If the URL doesn't match the claimed destination, don't click. Look for HTTPS and correct domain names.</p>
+                </div>
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-paperclip"></i></div>
+                    <h3>Unexpected Attachments</h3>
+                    <p>Be wary of unexpected attachments, especially .exe, .zip, .docm, or .js files. Verify with the sender before opening.</p>
+                </div>
+                <div class="identify-card">
+                    <div class="identify-icon"><i class="fas fa-gift"></i></div>
+                    <h3>Too Good to Be True</h3>
+                    <p>"You won a prize!" or "Get rich quick!" - If it sounds too good to be true, it probably is. Delete these messages immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection -->
+    <section class="section" id="protection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Protection & Best Practices</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="protection-grid">
+                <div class="protection-card" id="password-safety">
+                    <div class="protection-icon"><i class="fas fa-key"></i></div>
+                    <h3>Password Safety</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Use unique passwords for each account</li>
+                        <li><i class="fas fa-check-circle"></i> Minimum 12 characters with mixed types</li>
+                        <li><i class="fas fa-check-circle"></i> Use a password manager</li>
+                        <li><i class="fas fa-check-circle"></i> Never share passwords via email</li>
+                        <li><i class="fas fa-check-circle"></i> Change passwords every 90 days</li>
+                    </ul>
+                </div>
+                <div class="protection-card" id="mfa">
+                    <div class="protection-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Multi-Factor Authentication (MFA)</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Enable MFA on all accounts</li>
+                        <li><i class="fas fa-check-circle"></i> Use authenticator apps over SMS</li>
+                        <li><i class="fas fa-check-circle"></i> Biometric authentication when available</li>
+                        <li><i class="fas fa-check-circle"></i> Hardware security keys for critical accounts</li>
+                        <li><i class="fas fa-check-circle"></i> Never share MFA codes</li>
+                    </ul>
+                </div>
+                <div class="protection-card" id="safe-browsing">
+                    <div class="protection-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Safe Browsing</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Verify HTTPS before entering data</li>
+                        <li><i class="fas fa-check-circle"></i> Don't click on pop-up ads</li>
+                        <li><i class="fas fa-check-circle"></i> Use ad-blockers and anti-tracking</li>
+                        <li><i class="fas fa-check-circle"></i> Keep browser updated</li>
+                        <li><i class="fas fa-check-circle"></i> Clear cookies and cache regularly</li>
+                    </ul>
+                </div>
+                <div class="protection-card" id="best-practices">
+                    <div class="protection-icon"><i class="fas fa-clipboard-list"></i></div>
+                    <h3>Best Practices</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Think before you click</li>
+                        <li><i class="fas fa-check-circle"></i> Verify requests through other channels</li>
+                        <li><i class="fas fa-check-circle"></i> Report suspicious emails to IT</li>
+                        <li><i class="fas fa-check-circle"></i> Keep software and systems updated</li>
+                        <li><i class="fas fa-check-circle"></i> Regular security awareness training</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="section section-dark" id="quiz">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>Phishing Awareness Quiz</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-start" id="quizStart">
+                    <div class="quiz-start-icon"><i class="fas fa-question-circle"></i></div>
+                    <h3>Test Your Knowledge</h3>
+                    <p>Answer 10 questions about phishing awareness. You need 80% to pass.</p>
+                    <button class="btn btn-primary" onclick="startQuiz()">
+                        <i class="fas fa-play"></i> Start Quiz
+                    </button>
+                </div>
+                <div class="quiz-active hidden" id="quizActive">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" id="progressBar"></div>
+                        <span class="quiz-progress-text" id="progressText">Question 1 of 10</span>
+                    </div>
+                    <div class="quiz-score-display">
+                        Score: <span id="liveScore">0</span>/10
+                    </div>
+                    <div class="quiz-question" id="questionText"></div>
+                    <div class="quiz-options" id="quizOptions"></div>
+                    <div class="quiz-feedback hidden" id="quizFeedback"></div>
+                    <button class="btn btn-primary hidden" id="nextBtn" onclick="nextQuestion()">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="quiz-result hidden" id="quizResult">
+                    <div class="result-icon" id="resultIcon"><i class="fas fa-trophy"></i></div>
+                    <h3 id="resultTitle">Congratulations!</h3>
+                    <p id="resultText">You scored <span id="finalScore">0</span>/10</p>
+                    <div class="result-details">
+                        <div class="result-stat">
+                            <span class="result-stat-value" id="correctCount">0</span>
+                            <span class="result-stat-label">Correct</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="result-stat-value" id="wrongCount">0</span>
+                            <span class="result-stat-label">Wrong</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="result-stat-value" id="percentage">0%</span>
+                            <span class="result-stat-label">Score</span>
+                        </div>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-primary" onclick="startQuiz()">
+                            <i class="fas fa-redo"></i> Retry Quiz
+                        </button>
+                        <button class="btn btn-secondary" onclick="showReview()">
+                            <i class="fas fa-book"></i> Review Answers
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Checklist -->
+    <section class="section" id="checklist">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>Phishing Prevention Checklist</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="checklist-container">
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I verify email senders before responding</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I hover over links to check the real URL before clicking</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I never share passwords or sensitive information via email</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I use unique, strong passwords for each account</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I have enabled MFA on all my accounts</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I report suspicious emails to my security team</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I keep my software and devices updated</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I verify HTTPS before entering sensitive data</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I don't open unexpected attachments without verification</span>
+                    </label>
+                </div>
+                <div class="checklist-item">
+                    <label>
+                        <input type="checkbox" class="checklist-checkbox">
+                        <span class="checklist-custom"></span>
+                        <span class="checklist-text">I stay informed about the latest phishing techniques</span>
+                    </label>
+                </div>
+            </div>
+            <div class="checklist-progress">
+                <div class="checklist-progress-bar" id="checklistProgress"></div>
+                <span id="checklistCount">0/10 completed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-shield-halved"></i>
+                    <span>PhishAware</span>
+                </div>
+                <p class="footer-text">CodeAlpha Cybersecurity Internship Project | Phishing Awareness Training</p>
+                <p class="footer-copyright">&copy; 2026 CodeAlpha. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

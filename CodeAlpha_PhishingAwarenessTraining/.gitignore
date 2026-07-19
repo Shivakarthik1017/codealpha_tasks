@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Project specific
+*.pptx
+*.pdf
+*.log
+
+# Python if any
+__pycache__/
+*.py[cod]
+*$py.class

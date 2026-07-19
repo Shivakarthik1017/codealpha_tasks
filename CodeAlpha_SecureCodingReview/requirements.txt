@@ -1,0 +1,6 @@
+flask>=3.0.0
+flask-limiter>=3.5.0
+bcrypt>=4.1.0
+python-dotenv>=1.0.0
+werkzeug>=3.0.0
+bandit>=1.7.5
